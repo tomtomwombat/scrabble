@@ -1,0 +1,13 @@
+[package]
+name = "client_cli"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+fastrand = "2"
+game = { path = "../game" }
+strategies = { path = "../strategies" }
+
+[lib]
+path = "src/lib.rs"

@@ -1,0 +1,15 @@
+[package]
+name = "client_tui"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+crossterm = "0.29"
+fastrand = "2"
+game = { path = "../game" }
+ratatui = "0.30.2"
+strategies = { path = "../strategies" }
+
+[lib]
+path = "src/lib.rs"
