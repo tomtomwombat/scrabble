@@ -2,6 +2,9 @@
 
 Scrabble game and interface for implementing scrabble bots.
 
+<img width="856" height="661" alt="scrabble" src="https://github.com/user-attachments/assets/3d3c7200-d439-414e-b26a-1637902ef3d1" />
+
+
 ## Usage
 ### Play against a simple bot
 ```
